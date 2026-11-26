@@ -1,5 +1,5 @@
-# Ficheros para mlflow
+# MLflow server deployment files
 
-Ficheros para trabajar con mlflow en [Administración de Sistemas](http://go.ehu.eus/adminsis).
+Deploy MLflow server using Docker Compose. Insecure configuration for demonstration purposes. Files adapted from [repositorio oficial](https://github.com/mlflow/mlflow/tree/master/docker-compose).
 
-Fichero de despliegue adaptados de [repositorio oficial](https://github.com/mlflow/mlflow/tree/master/docker-compose).
+[Systems Administration](http://go.ehu.eus/adminsis) module, BSc in Computing and Information Systems, University of the Basque Country.
